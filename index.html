@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>document.documentElement.classList.add('js');</script>
+  <title>YEL Consulting — Cybersécurité et sécurisation de l'IA</title>
+  <meta name="description" content="YEL Consulting, cabinet de conseil en cybersécurité depuis 2013 : sécurisation des usages de l'IA (LLM, agents, MCP), architecture sécurité, analyse de risques, pilotage de programmes stratégiques.">
+  <meta name="theme-color" content="#292929">
+  <link rel="alternate" hreflang="fr" href="https://yel-consulting.eu/">
+  <link rel="alternate" hreflang="en" href="https://yel-consulting.eu/en/">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Saira+Stencil+One&family=Saira:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css?v=7">
+</head>
+<body>
+
+<!-- ================= NAVIGATION ================= -->
+<header class="nav" id="nav">
+  <div class="container nav-inner">
+    <a href="#accueil" class="nav-logo" aria-label="YEL Consulting, accueil">
+      <img src="assets/logo.png" alt="YEL Consulting — Cybersecurity Expert" width="492" height="154">
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#apropos">À propos</a></li>
+      <li><a href="#expertises">Expertises</a></li>
+      <li><a href="#secteurs">Secteurs</a></li>
+      <li><a href="#fondateur">Fondateur</a></li>
+      <li><a href="#references">Références</a></li>
+      <li><a href="#contact" class="btn btn-primary">Contact</a></li>
+      <li class="lang-switch"><span aria-current="true">FR</span><a href="en/" hreflang="en" lang="en" aria-label="English version">EN</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+<!-- ================= HERO ================= -->
+<section class="hero" id="accueil">
+  <canvas id="network" aria-hidden="true"></canvas>
+  <div class="container hero-grid">
+    <div class="hero-text">
+      <div class="eyebrow reveal">Cabinet de conseil depuis 2013</div>
+      <h1 class="reveal">Expertise en<br><span class="typed" id="typed" data-words='["cybersécurité", "sécurisation de l&#39;IA", "architecture sécurité", "analyse de risques", "pilotage de programmes"]'>cybersécurité</span><span class="caret" aria-hidden="true"></span></h1>
+      <p class="hero-sub reveal">Depuis 2013, YEL Consulting sécurise les systèmes d'information de grands groupes bancaires, publics et de santé, et accompagne aujourd'hui leurs usages de l'IA (LLM, agents, MCP) : de l'analyse de risques à l'architecture, de la stratégie au terrain.</p>
+      <div class="hero-cta reveal">
+        <a href="#contact" class="btn btn-primary">Parlons de votre projet
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a href="#expertises" class="btn btn-ghost">Nos expertises</a>
+      </div>
+    </div>
+
+    <!-- Illustration hero : bouclier central, orbites, flux -->
+    <div class="hero-art reveal" aria-hidden="true">
+      <svg viewBox="0 0 480 480" fill="none">
+        <defs>
+          <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#faa200" stop-opacity=".35"/>
+            <stop offset="100%" stop-color="#faa200" stop-opacity="0"/>
+          </radialGradient>
+          <linearGradient id="shieldGrad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#ffb52e"/>
+            <stop offset="100%" stop-color="#e08e00"/>
+          </linearGradient>
+        </defs>
+        <circle cx="240" cy="240" r="200" fill="url(#glow)"/>
+        <!-- anneaux -->
+        <g class="spin-slow"><circle cx="240" cy="240" r="200" stroke="#faa200" stroke-opacity=".35" stroke-width="1.5" stroke-dasharray="2 10"/></g>
+        <g class="spin-rev">
+          <circle cx="240" cy="240" r="158" stroke="#faa200" stroke-opacity=".5" stroke-width="1.5" stroke-dasharray="40 14 4 14"/>
+          <rect x="232" y="74" width="16" height="16" rx="4" fill="#faa200"/>
+          <rect x="74" y="232" width="12" height="12" rx="3" fill="#faa200" fill-opacity=".7"/>
+          <circle cx="352" cy="352" r="7" fill="#ffc04d"/>
+        </g>
+        <g class="spin-slow">
+          <circle cx="240" cy="240" r="118" stroke="#5a5a5a" stroke-width="1"/>
+          <circle cx="358" cy="240" r="5" fill="#faa200"/>
+          <circle cx="122" cy="240" r="5" fill="#faa200"/>
+        </g>
+        <!-- satellites -->
+        <g class="float" style="animation-delay:-1s">
+          <rect x="356" y="88" width="84" height="54" rx="12" fill="#323232" stroke="#faa200" stroke-opacity=".6"/>
+          <text x="398" y="113" text-anchor="middle" fill="#faa200" font-family="Saira Stencil One, sans-serif" font-size="18">IA</text>
+          <text x="398" y="131" text-anchor="middle" fill="#b5b5b5" font-family="Saira, sans-serif" font-size="11">LLM · agents</text>
+        </g>
+        <g class="float" style="animation-delay:-3s">
+          <rect x="30" y="330" width="96" height="54" rx="12" fill="#323232" stroke="#faa200" stroke-opacity=".6"/>
+          <text x="78" y="355" text-anchor="middle" fill="#faa200" font-family="Saira Stencil One, sans-serif" font-size="16">MCP</text>
+          <text x="78" y="373" text-anchor="middle" fill="#b5b5b5" font-family="Saira, sans-serif" font-size="11">gateway</text>
+        </g>
+        <g class="float" style="animation-delay:-4.5s">
+          <rect x="40" y="70" width="90" height="54" rx="12" fill="#323232" stroke="#5a5a5a"/>
+          <path d="M66 104c-6 0-10-4-10-9s4-9 9-9c2-6 7-9 13-9 8 0 14 6 14 13 5 0 9 4 9 8s-4 6-9 6z" stroke="#faa200" stroke-width="2" fill="none"/>
+        </g>
+        <g class="float" style="animation-delay:-2s">
+          <rect x="350" y="350" width="90" height="54" rx="12" fill="#323232" stroke="#5a5a5a"/>
+          <rect x="382" y="374" width="26" height="20" rx="3" stroke="#faa200" stroke-width="2"/>
+          <path d="M387 374v-6a8 8 0 0 1 16 0v6" stroke="#faa200" stroke-width="2"/>
+        </g>
+        <!-- liaisons -->
+        <path d="M356 125 L300 180" stroke="#faa200" stroke-width="1.5" class="flow"/>
+        <path d="M126 345 L185 295" stroke="#faa200" stroke-width="1.5" class="flow"/>
+        <path d="M130 105 L188 175" stroke="#5a5a5a" stroke-width="1.5" class="flow-slow"/>
+        <path d="M350 365 L292 300" stroke="#5a5a5a" stroke-width="1.5" class="flow-slow"/>
+        <!-- bouclier -->
+        <g class="pulse">
+          <path d="M240 150 L310 178 V238 C310 284 280 316 240 332 C200 316 170 284 170 238 V178 Z" fill="url(#shieldGrad)"/>
+          <path d="M240 166 L296 188 V238 C296 274 273 300 240 314 C207 300 184 274 184 238 V188 Z" fill="#292929"/>
+          <!-- motif du logo : deux carrés imbriqués -->
+          <rect x="212" y="206" width="36" height="36" rx="8" stroke="#faa200" stroke-width="7"/>
+          <rect x="232" y="226" width="36" height="36" rx="8" fill="#faa200"/>
+          <rect x="239" y="233" width="22" height="22" rx="4" fill="#292929"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+  <a href="#apropos" class="scroll-hint" aria-label="Défiler vers la suite"></a>
+</section>
+
+<!-- ================= À PROPOS ================= -->
+<section class="section" id="apropos">
+  <div class="container about-grid">
+    <div class="about-text">
+      <div class="section-head reveal">
+        <div class="eyebrow">À propos</div>
+        <h2>La sécurité se joue dans l'<span class="accent">architecture</span> et dans la <span class="accent">conduite</span> des projets</h2>
+      </div>
+      <p class="reveal">YEL Consulting est un cabinet de conseil en cybersécurité fondé en 2013, né d'une conviction : la sécurité d'un système d'information se joue autant dans les choix d'architecture que dans la conduite des projets. Nous accompagnons les grandes organisations dans la sécurisation de leurs systèmes d'information et de leurs usages de l'IA.</p>
+      <p class="reveal">Le cabinet s'appuie sur plus de 18 ans de terrain en cybersécurité, en environnements critiques, qui couvrent toute la chaîne de valeur de la sécurité :</p>
+
+      <ul class="skill-list stagger">
+        <li class="reveal" style="--i:0"><div class="dot">01</div><div><strong>Sécurisation des usages de l'IA</strong><span>Encadrement des LLM et des agents IA, on-premises comme dans le cloud (OpenAI, Google Gemini, Anthropic…), sécurisation des accès aux outils et aux données via des passerelles MCP.</span></div></li>
+        <li class="reveal" style="--i:1"><div class="dot">02</div><div><strong>Architecture sécurité</strong><span>Conception d'architectures pour les projets métier et d'infrastructure, sécurité de la production, cloud privé et datacenters.</span></div></li>
+        <li class="reveal" style="--i:2"><div class="dot">03</div><div><strong>Analyse de risques</strong><span>Évaluation des risques projets et cyber, plans d'actions, continuité d'activité, référentiels et politiques de sécurité.</span></div></li>
+        <li class="reveal" style="--i:3"><div class="dot">04</div><div><strong>Pilotage de programmes stratégiques</strong><span>Conduite de programmes infrastructure et cybersécurité à l'échelle d'un groupe, Product Ownership, coordination de multiples parties prenantes.</span></div></li>
+        <li class="reveal" style="--i:4"><div class="dot">05</div><div><strong>Management d'équipes</strong><span>Encadrement d'équipes d'experts et d'équipes projets transverses (sécurité, réseau, système, télécoms).</span></div></li>
+        <li class="reveal" style="--i:5"><div class="dot">06</div><div><strong>Audit et tests d'intrusion</strong><span>Audits techniques, audits de vulnérabilités, suivi des recommandations.</span></div></li>
+        <li class="reveal" style="--i:6"><div class="dot">07</div><div><strong>Intégration de solutions</strong><span>Pare-feu, VPN, proxy, IDS/IPS, SIEM et corrélation de logs, du maquettage à la mise en production.</span></div></li>
+      </ul>
+
+      <div class="quote reveal">
+        <p>Ce double regard, technique et organisationnel, nous permet de relier les exigences de sécurité aux réalités de vos projets métier. Nous concevons des architectures robustes, évaluons les risques avec pragmatisme et faisons avancer vos équipes vers un niveau de sécurité mesurable.</p>
+      </div>
+    </div>
+
+    <!-- Illustration : couches du SI protégées -->
+    <div class="about-art reveal from-right" aria-hidden="true">
+      <svg viewBox="0 0 530 520" fill="none">
+        <defs>
+          <linearGradient id="layerTop" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#ffb52e"/><stop offset="1" stop-color="#e08e00"/>
+          </linearGradient>
+          <clipPath id="stackClip"><rect x="40" y="100" width="380" height="330"/></clipPath>
+        </defs>
+        <!-- couche 3 : infrastructure -->
+        <g class="float" style="animation-delay:-2s">
+          <path d="M230 300 L400 380 L230 460 L60 380 Z" fill="#323232" stroke="#5a5a5a" stroke-width="1.5"/>
+          <path d="M60 380 V396 L230 476 V460 Z" fill="#262626"/>
+          <path d="M400 380 V396 L230 476 V460 Z" fill="#1f1f1f"/>
+          <g stroke="#5a5a5a" stroke-width="1.2">
+            <path d="M120 380 L230 330 L340 380"/><path d="M150 395 L230 358 L310 395"/>
+          </g>
+          <circle cx="230" cy="330" r="4" fill="#faa200" class="blink-led"/>
+          <circle cx="120" cy="380" r="4" fill="#faa200" class="blink-led" style="animation-delay:-.7s"/>
+          <circle cx="340" cy="380" r="4" fill="#faa200" class="blink-led" style="animation-delay:-1.4s"/>
+          <text x="410" y="440" fill="#8a8a8a" font-family="Saira, sans-serif" font-size="13">Infrastructure</text>
+        </g>
+        <!-- couche 2 : applications / données -->
+        <g class="float" style="animation-delay:-1s">
+          <path d="M230 210 L400 290 L230 370 L60 290 Z" fill="#383838" stroke="#6a6a6a" stroke-width="1.5"/>
+          <path d="M60 290 V306 L230 386 V370 Z" fill="#2b2b2b"/>
+          <path d="M400 290 V306 L230 386 V370 Z" fill="#232323"/>
+          <g fill="#faa200" fill-opacity=".25" stroke="#faa200" stroke-opacity=".7">
+            <path d="M170 280 L200 266 L230 280 L200 294 Z"/>
+            <path d="M230 280 L260 266 L290 280 L260 294 Z"/>
+            <path d="M200 308 L230 294 L260 308 L230 322 Z"/>
+          </g>
+          <text x="410" y="350" fill="#8a8a8a" font-family="Saira, sans-serif" font-size="13">Données</text>
+        </g>
+        <!-- couche 1 : IA -->
+        <g class="float">
+          <path d="M230 120 L400 200 L230 280 L60 200 Z" fill="url(#layerTop)" fill-opacity=".92"/>
+          <path d="M60 200 V216 L230 296 V280 Z" fill="#b97400"/>
+          <path d="M400 200 V216 L230 296 V280 Z" fill="#9a6000"/>
+          <g stroke="#292929" stroke-width="2.2" stroke-linecap="round">
+            <path d="M230 165 L180 195 M230 165 L280 195 M180 195 L230 225 M280 195 L230 225 M230 165 V225"/>
+          </g>
+          <g fill="#292929"><circle cx="230" cy="165" r="7"/><circle cx="180" cy="195" r="7"/><circle cx="280" cy="195" r="7"/><circle cx="230" cy="225" r="7"/></g>
+          <text x="410" y="230" fill="#faa200" font-family="Saira Stencil One, sans-serif" font-size="15">IA</text>
+        </g>
+        <!-- faisceau de scan -->
+        <g clip-path="url(#stackClip)">
+          <rect x="40" y="100" width="380" height="3" fill="#faa200" opacity=".7" class="scan"/>
+        </g>
+        <!-- bouclier flottant -->
+        <g class="pulse">
+          <path d="M230 28 L272 44 V80 C272 106 254 122 230 132 C206 122 188 106 188 80 V44 Z" fill="#292929" stroke="#faa200" stroke-width="3"/>
+          <path d="M213 79 L226 92 L249 67" stroke="#faa200" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+        <path d="M230 134 V160" stroke="#faa200" stroke-width="2" class="flow"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- ================= EXPERTISES ================= -->
+<section class="section section-alt" id="expertises">
+  <div class="container">
+    <div class="section-head center reveal">
+      <div class="eyebrow">Nos expertises</div>
+      <h2>De la stratégie au <span class="accent">terrain</span></h2>
+      <p>Une offre complète pour sécuriser vos systèmes d'information et vos nouveaux usages de l'intelligence artificielle.</p>
+    </div>
+
+    <!-- Expertise phare : IA -->
+    <article class="feature-ai reveal">
+      <div>
+        <span class="tag">Expertise phare</span>
+        <h3>Sécurisation des usages de l'IA</h3>
+        <p>Accompagnement à la sécurisation des usages de l'intelligence artificielle, notamment des LLM et des agents IA, en environnement on-premises comme dans le cloud (OpenAI, Google Gemini, Anthropic…) : analyse des risques propres à l'IA, architecture et gouvernance des accès aux modèles et aux données, mise en place et sécurisation de passerelles MCP (MCP gateway) pour contrôler les outils et les données accessibles aux agents.</p>
+        <div class="chips"><span>LLM</span><span>Agents IA</span><span>MCP gateway</span><span>On-premises</span><span>Cloud</span><span>Gouvernance des accès</span></div>
+      </div>
+      <!-- Schéma MCP gateway -->
+      <div aria-hidden="true">
+        <svg viewBox="0 0 520 340" fill="none">
+          <!-- agents -->
+          <g font-family="Saira, sans-serif" font-size="12" fill="#b5b5b5">
+            <g class="float"><rect x="10" y="30" width="110" height="52" rx="10" fill="#292929" stroke="#5a5a5a"/>
+              <circle cx="36" cy="56" r="10" stroke="#faa200" stroke-width="2"/><circle cx="36" cy="56" r="3" fill="#faa200"/><text x="54" y="60">Agent IA</text></g>
+            <g class="float" style="animation-delay:-2s"><rect x="10" y="144" width="110" height="52" rx="10" fill="#292929" stroke="#5a5a5a"/>
+              <path d="M26 158h20v14h-8l-6 6v-6h-6z" stroke="#faa200" stroke-width="2" stroke-linejoin="round"/><text x="54" y="174">LLM</text></g>
+            <g class="float" style="animation-delay:-4s"><rect x="10" y="258" width="110" height="52" rx="10" fill="#292929" stroke="#5a5a5a"/>
+              <rect x="20" y="275" width="16" height="16" rx="4" stroke="#faa200" stroke-width="2"/><path d="M24.5 283h7" stroke="#faa200" stroke-width="2"/><text x="41" y="280" font-size="10"><tspan x="41">IDE /</tspan><tspan x="41" dy="13">Coding Agent</tspan></text></g>
+          </g>
+          <!-- flux entrants -->
+          <g stroke="#faa200" stroke-width="2">
+            <path d="M120 56 C170 56 170 150 200 160" class="flow"/>
+            <path d="M120 170 H200" class="flow"/>
+            <path d="M120 284 C170 284 170 190 200 180" class="flow"/>
+          </g>
+          <!-- passerelle -->
+          <g>
+            <rect x="200" y="96" width="120" height="148" rx="16" fill="#3a2e17" stroke="#faa200" stroke-width="2"/>
+            <g class="pulse">
+              <path d="M260 120 L286 130 V152 C286 170 275 182 260 188 C245 182 234 170 234 152 V130 Z" fill="#faa200"/>
+              <path d="M250 154 L257 161 L271 146" stroke="#292929" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </g>
+            <text x="260" y="212" text-anchor="middle" fill="#faa200" font-family="Saira Stencil One, sans-serif" font-size="17">MCP</text>
+            <text x="260" y="230" text-anchor="middle" fill="#f2f2f2" font-family="Saira, sans-serif" font-size="12">gateway</text>
+          </g>
+          <!-- flux sortants -->
+          <g stroke="#faa200" stroke-width="2" stroke-opacity=".8">
+            <path d="M320 150 C360 140 360 56 400 56" class="flow-slow"/>
+            <path d="M320 170 H400" class="flow-slow"/>
+            <path d="M320 190 C360 200 360 284 400 284" class="flow-slow"/>
+          </g>
+          <!-- flux bloqué -->
+          <g>
+            <path d="M320 120 L360 100" stroke="#8a8a8a" stroke-width="2" stroke-dasharray="4 6"/>
+            <circle cx="368" cy="96" r="11" fill="#292929" stroke="#e5484d" stroke-width="2"/>
+            <path d="M363 91l10 10M373 91l-10 10" stroke="#e5484d" stroke-width="2" stroke-linecap="round"/>
+          </g>
+          <!-- outils / données -->
+          <g font-family="Saira, sans-serif" font-size="12" fill="#b5b5b5">
+            <rect x="400" y="30" width="110" height="52" rx="10" fill="#292929" stroke="#5a5a5a"/>
+            <ellipse cx="426" cy="49" rx="10" ry="4" stroke="#faa200" stroke-width="2"/><path d="M416 49v14c0 2 4 4 10 4s10-2 10-4V49" stroke="#faa200" stroke-width="2"/><text x="444" y="60">Données</text>
+            <rect x="400" y="144" width="110" height="52" rx="10" fill="#292929" stroke="#5a5a5a"/>
+            <path d="M420 162l-6 8 6 8M432 162l6 8-6 8" stroke="#faa200" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><text x="448" y="174">API</text>
+            <rect x="400" y="258" width="110" height="52" rx="10" fill="#292929" stroke="#5a5a5a"/>
+            <path d="M418 272h12l6 6v14h-18z" stroke="#faa200" stroke-width="2" stroke-linejoin="round"/><text x="446" y="288">Outils</text>
+          </g>
+          <text x="260" y="320" text-anchor="middle" fill="#8a8a8a" font-family="Saira, sans-serif" font-size="12">Contrôle, filtrage et traçabilité des accès des agents</text>
+        </svg>
+      </div>
+    </article>
+
+    <div class="cards stagger">
+      <article class="card reveal" style="--i:0">
+        <svg class="icon" viewBox="0 0 64 64" fill="none" stroke="#faa200" stroke-width="2.5" stroke-linejoin="round">
+          <rect x="8" y="10" width="20" height="14" rx="3"/><rect x="36" y="10" width="20" height="14" rx="3"/><rect x="22" y="40" width="20" height="14" rx="3"/>
+          <path d="M18 24v8h28v-8M32 32v8" stroke-linecap="round"/>
+        </svg>
+        <h3>Architecture de sécurité</h3>
+        <p>Conception et revue d'architectures sécurisées (réseau, datacenter, cloud privé, zoning applicatif), rédaction de dossiers d'architecture technique, accompagnement sécurité des projets métier et infrastructure.</p>
+      </article>
+      <article class="card reveal" style="--i:1">
+        <svg class="icon" viewBox="0 0 64 64" fill="none" stroke="#faa200" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M32 8 L58 54 H6 Z"/><path d="M32 26v14"/><circle cx="32" cy="47" r="1.5" fill="#faa200"/>
+        </svg>
+        <h3>Analyse de risques et gouvernance</h3>
+        <p>Analyses de risques projets, politiques et référentiels de sécurité (PSSI, procédures, standards techniques), plans de continuité et de reprise d'activité (PCA/PRA), tableaux de bord sécurité, conformité (dont PCI-DSS).</p>
+      </article>
+      <article class="card reveal" style="--i:2">
+        <svg class="icon" viewBox="0 0 64 64" fill="none" stroke="#faa200" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M14 54V10"/><path d="M14 12h30l-6 9 6 9H14"/><path d="M8 54h14"/>
+        </svg>
+        <h3>Pilotage de programmes stratégiques</h3>
+        <p>Conduite de programmes infrastructure et cybersécurité à l'échelle d'un groupe, Product Ownership cybersécurité, cadrage, planification, suivi budgétaire et reporting auprès des directions, coordination des métiers, des équipes IT et des fournisseurs.</p>
+      </article>
+      <article class="card reveal" style="--i:3">
+        <svg class="icon" viewBox="0 0 64 64" fill="none" stroke="#faa200" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="32" cy="20" r="8"/><circle cx="13" cy="28" r="6"/><circle cx="51" cy="28" r="6"/>
+          <path d="M18 52c0-8 6-14 14-14s14 6 14 14"/><path d="M4 50c0-6 4-10 9-10M60 50c0-6-4-10-9-10"/>
+        </svg>
+        <h3>Management d'équipes</h3>
+        <p>Encadrement d'équipes d'experts cybersécurité et d'équipes projets transverses (sécurité, réseau, système, ToIP), organisation et priorisation de l'activité, montée en compétences et transfert de savoir-faire.</p>
+      </article>
+      <article class="card reveal" style="--i:4">
+        <svg class="icon" viewBox="0 0 64 64" fill="none" stroke="#faa200" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="27" cy="27" r="16"/><path d="M39 39l15 15"/><path d="M20 27l5 5 9-10"/>
+        </svg>
+        <h3>Audit et tests d'intrusion</h3>
+        <p>Pilotage d'audits techniques, audits de vulnérabilités, tests d'intrusion, audits de politique de sécurité, suivi des plans d'actions correctifs.</p>
+      </article>
+      <article class="card reveal" style="--i:5">
+        <svg class="icon" viewBox="0 0 64 64" fill="none" stroke="#faa200" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="6" y="12" width="52" height="40" rx="4"/><path d="M6 25h52M6 38h52M24 12v13M40 25v13M20 38v14M44 38v14"/>
+        </svg>
+        <h3>Intégration de solutions de sécurité</h3>
+        <p>Pare-feu et VPN (Juniper, Fortinet, Cisco ASA), proxies et passerelles web et mail (Blue Coat, Cisco IronPort), IDS/IPS, filtrage d'URL, SIEM et corrélation de logs (ArcSight). Maquettage, pilote, transfert de compétences, support niveau 3.</p>
+      </article>
+      <article class="card reveal" style="--i:6">
+        <svg class="icon" viewBox="0 0 64 64" fill="none" stroke="#faa200" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="8" y="14" width="48" height="32" rx="4"/><path d="M24 54h16M32 46v8"/><path d="M18 36l8-8 6 6 12-12"/>
+        </svg>
+        <h3>Avant-vente et rédaction de cahier des charges</h3>
+        <p>Qualification des besoins, rédaction de cahiers des charges, PoC (Proof of Concept), réponses aux appels d'offres, partenariats technologiques, formation et services professionnels.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CHIFFRES ================= -->
+<section class="section" id="chiffres">
+  <div class="container">
+    <div class="stats stagger">
+      <div class="stat reveal" style="--i:0"><div class="num" data-count="2013" data-from="1990">2013</div><div class="label">Au service des grands comptes depuis</div></div>
+      <div class="stat reveal" style="--i:1"><div class="num" data-count="18" data-suffix="+">18+</div><div class="label">Années d'expertise en cybersécurité</div></div>
+      <div class="stat reveal" style="--i:2"><div class="num" data-count="7">7</div><div class="label">Secteurs : banque, public, transport, industrie, médias, santé, éditeurs</div></div>
+      <div class="stat reveal" style="--i:3"><div class="num" data-count="2">2</div><div class="label">Langues d'intervention : français et anglais (EMEA)</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SECTEURS ================= -->
+<section class="section section-alt" id="secteurs">
+  <div class="container">
+    <div class="section-head center reveal">
+      <div class="eyebrow">Secteurs</div>
+      <h2>Au cœur d'environnements <span class="accent">critiques</span></h2>
+      <p>Depuis 2013, nous intervenons là où la sécurité ne souffre aucun compromis.</p>
+    </div>
+    <div class="sectors stagger">
+      <article class="sector reveal" style="--i:0">
+        <svg viewBox="0 0 64 64" fill="none" stroke="#faa200" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M6 24 L32 8 L58 24 Z"/><path d="M12 28v20M24 28v20M40 28v20M52 28v20"/><path d="M6 54h52"/>
+        </svg>
+        <h3>Banque et finance</h3>
+        <p>Architecture sécurité des projets métier et d'infrastructure, sécurité de la production IT, appui au RSSI (continuité d'activité, analyses de risques, référentiel documentaire), expertise cyber et analyse de risques.</p>
+      </article>
+      <article class="sector reveal" style="--i:1">
+        <svg viewBox="0 0 64 64" fill="none" stroke="#faa200" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="10" y="20" width="44" height="34" rx="3"/><path d="M10 30h44"/><path d="M20 20v-8h24v8"/><path d="M28 54V42h8v12"/>
+        </svg>
+        <h3>Secteur public</h3>
+        <p>Pilotage produit cybersécurité et architecture d'infrastructure pour un grand groupe public.</p>
+      </article>
+      <article class="sector reveal" style="--i:2">
+        <svg viewBox="0 0 64 64" fill="none" stroke="#faa200" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="14" y="6" width="36" height="42" rx="8"/><path d="M14 28h36"/><path d="M24 14h16"/><circle cx="23" cy="38" r="2.5" fill="#faa200"/><circle cx="41" cy="38" r="2.5" fill="#faa200"/><path d="M20 48l-6 10M44 48l6 10M18 54h28"/>
+        </svg>
+        <h3>Transport</h3>
+        <p>Accompagnement cybersécurité d'un grand opérateur de transport ferroviaire, dont les systèmes critiques servent chaque jour des millions de voyageurs.</p>
+      </article>
+      <article class="sector reveal" style="--i:3">
+        <svg viewBox="0 0 64 64" fill="none" stroke="#faa200" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M6 56V30l14 8v-8l14 8v-8l14 8V10h10v46z"/><path d="M14 48h6M28 48h6M42 48h6"/>
+        </svg>
+        <h3>Industrie</h3>
+        <p>Accompagnement cybersécurité d'un équipementier automobile de rang mondial, où la sécurité des systèmes d'information protège la production et l'innovation.</p>
+      </article>
+      <article class="sector reveal" style="--i:4">
+        <svg viewBox="0 0 64 64" fill="none" stroke="#faa200" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="6" y="12" width="52" height="34" rx="4"/><path d="M28 22v14l12-7z" fill="#faa200"/><path d="M22 56h20M32 46v10"/>
+        </svg>
+        <h3>Médias</h3>
+        <p>Accompagnement cybersécurité d'un grand groupe audiovisuel, où la continuité de diffusion et la protection des contenus sont essentielles.</p>
+      </article>
+      <article class="sector reveal" style="--i:5">
+        <svg viewBox="0 0 64 64" fill="none" stroke="#faa200" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="8" y="8" width="48" height="48" rx="12"/><path d="M26 18h12v8h8v12h-8v8H26v-8h-8V26h8z"/>
+        </svg>
+        <h3>Santé</h3>
+        <p>Pilotage d'un programme infrastructure à l'échelle d'un groupe.</p>
+      </article>
+      <article class="sector reveal" style="--i:6">
+        <svg viewBox="0 0 64 64" fill="none" stroke="#faa200" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M22 20L8 32l14 12M42 20l14 12-14 12M36 12l-8 40"/>
+        </svg>
+        <h3>Éditeurs et solutions de sécurité</h3>
+        <p>Qualification des besoins, rédaction de cahiers des charges, PoC (Proof of Concept) et déploiement de solutions de gestion des vulnérabilités, de fuzzing et d'analyse de code source, en France et en EMEA, y compris pour des opérateurs d'importance vitale (OIV).</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FONDATEUR ================= -->
+<section class="section" id="fondateur">
+  <div class="container founder">
+    <!-- Portrait : monogramme (à remplacer par une photo si souhaité) -->
+    <div class="founder-art reveal from-left" aria-hidden="true">
+      <svg viewBox="0 0 320 320" fill="none">
+        <g class="spin-slow"><circle cx="160" cy="160" r="150" stroke="#faa200" stroke-opacity=".35" stroke-width="1.5" stroke-dasharray="2 9"/></g>
+        <g class="spin-rev">
+          <circle cx="160" cy="160" r="128" stroke="#faa200" stroke-opacity=".55" stroke-width="1.5" stroke-dasharray="60 16 4 16"/>
+          <rect x="153" y="25" width="14" height="14" rx="3" fill="#faa200"/>
+        </g>
+        <circle cx="160" cy="160" r="104" fill="#323232" stroke="#faa200" stroke-width="3"/>
+        <text x="160" y="182" text-anchor="middle" fill="#faa200" font-family="Saira Stencil One, sans-serif" font-size="64">YE</text>
+      </svg>
+    </div>
+    <div class="founder-text">
+      <div class="section-head reveal">
+        <div class="eyebrow">Le fondateur</div>
+        <h2>Younès <span class="accent">Elmountacir</span></h2>
+        <p class="founder-role">Fondateur de YEL Consulting · Architecte et expert en cybersécurité</p>
+      </div>
+      <p class="reveal">Ingénieur systèmes, réseaux et télécoms (INSIA Paris), j'ai commencé ma carrière en 2004 dans l'administration des systèmes et des réseaux, avant de me spécialiser dans la cybersécurité en 2008 : intégration de solutions, audits et tests d'intrusion, puis direction d'un pôle audit et conseil.</p>
+      <p class="reveal">J'ai fondé YEL Consulting en 2013 pour mettre cette expérience au service des grandes organisations. J'ai depuis été architecte sécurité, adjoint au RSSI, Product Owner cybersécurité, responsable de programme et team leader, dans la banque, le secteur public et la santé.</p>
+      <p class="reveal">Aujourd'hui, j'accompagne en priorité un nouveau défi : permettre aux organisations d'adopter l'IA générative et les agents en toute sécurité.</p>
+      <ul class="founder-facts stagger">
+        <li class="reveal" style="--i:0"><strong>Ingénieur INSIA Paris</strong><span>Mention spéciale du jury</span></li>
+        <li class="reveal" style="--i:1"><strong>18+ ans</strong><span>en cybersécurité</span></li>
+        <li class="reveal" style="--i:2"><strong>Français · Anglais</strong><span>France et EMEA</span></li>
+      </ul>
+      <a href="https://www.linkedin.com/in/youn%C3%A8s-elmountacir-13784773/" target="_blank" rel="noopener" class="btn btn-ghost reveal">Voir mon profil LinkedIn
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= RÉFÉRENCES ================= -->
+<section class="section section-alt" id="references">
+  <div class="container">
+    <div class="section-head center reveal">
+      <div class="eyebrow">Références</div>
+    </div>
+    <div class="clients stagger">
+      <div class="client reveal" style="--i:0"><div class="client-logo"><img src="assets/clients/bnp-paribas.svg" alt="BNP Paribas" loading="lazy"></div><span class="client-sector">Banque et finance</span></div>
+      <div class="client reveal" style="--i:1"><div class="client-logo"><img src="assets/clients/assemblee-nationale.svg" alt="Assemblée nationale" loading="lazy"></div><span class="client-sector">Institution publique</span></div>
+      <div class="client reveal" style="--i:2"><div class="client-logo"><img src="assets/clients/sncf.png" alt="SNCF" loading="lazy"></div><span class="client-sector">Transport</span></div>
+      <div class="client reveal" style="--i:3"><div class="client-logo"><img src="assets/clients/valeo.svg" alt="Valeo" loading="lazy"></div><span class="client-sector">Industrie automobile</span></div>
+      <div class="client reveal" style="--i:4"><div class="client-logo"><img src="assets/clients/la-poste.svg" alt="Groupe La Poste" loading="lazy"></div><span class="client-sector">Secteur public</span></div>
+      <div class="client reveal" style="--i:5"><div class="client-logo"><img src="assets/clients/m6.svg" alt="M6" loading="lazy"></div><span class="client-sector">Médias</span></div>
+      <div class="client reveal" style="--i:6"><div class="client-logo"><img src="assets/clients/orpea.svg" alt="ORPEA" loading="lazy"></div><span class="client-sector">Santé</span></div>
+      <div class="client reveal" style="--i:7"><div class="client-logo"><img src="assets/clients/dexia.svg" alt="Dexia" loading="lazy"></div><span class="client-sector">Banque et finance</span></div>
+      <div class="client reveal" style="--i:8"><div class="client-logo"><span class="client-wordmark">Beyond Security</span></div><span class="client-sector">Éditeur de sécurité</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact">
+  <div class="container">
+    <div class="contact reveal">
+      <div>
+        <div class="eyebrow">Contact</div>
+        <h2>Parlons de votre <span class="accent">projet</span></h2>
+        <p>Sécurisation de vos usages de l'IA, architecture, analyse de risques ou pilotage d'un programme stratégique : échangeons sur vos enjeux.</p>
+        <div class="hero-cta">
+          <a href="mailto:contact@yel-consulting.eu" class="btn btn-primary">contact@yel-consulting.eu
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a href="https://www.linkedin.com/in/youn%C3%A8s-elmountacir-13784773/" target="_blank" rel="noopener" class="btn btn-ghost">LinkedIn</a>
+        </div>
+      </div>
+      <!-- Illustration : cadenas -->
+      <svg class="contact-art" viewBox="0 0 240 260" fill="none" aria-hidden="true">
+        <g class="spin-slow"><circle cx="120" cy="150" r="104" stroke="#faa200" stroke-opacity=".3" stroke-dasharray="3 9" stroke-width="2"/></g>
+        <path d="M78 118V86a42 42 0 0 1 84 0v32" stroke="#faa200" stroke-width="12" stroke-linecap="round" class="draw"/>
+        <rect x="56" y="112" width="128" height="104" rx="20" fill="#faa200"/>
+        <rect x="68" y="124" width="104" height="80" rx="12" fill="#292929"/>
+        <g class="pulse">
+          <circle cx="120" cy="156" r="12" fill="#faa200"/>
+          <path d="M120 164v20" stroke="#faa200" stroke-width="8" stroke-linecap="round"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="container footer-inner">
+    <img src="assets/logo.png" alt="YEL Consulting" width="492" height="154">
+    <p>© <span id="year">2026</span> YEL Consulting — Conseil en cybersécurité et sécurisation de l'IA</p>
+  </div>
+</footer>
+
+<script src="assets/js/main.js?v=3"></script>
+</body>
+</html>

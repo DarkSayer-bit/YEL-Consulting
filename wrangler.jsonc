@@ -1,0 +1,9 @@
+// Configuration Cloudflare Workers : site statique, sans code serveur.
+// "name" doit correspondre au nom du projet dans le tableau de bord Cloudflare.
+{
+  "name": "yel-consulting",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./"
+  }
+}

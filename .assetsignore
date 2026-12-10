@@ -1,0 +1,7 @@
+# Fichiers du dépôt à ne pas publier sur le site
+.git
+.gitignore
+.assetsignore
+wrangler.jsonc
+node_modules
+.DS_Store
