@@ -261,6 +261,8 @@ footer { padding: 48px 0 36px; border-top: 1px solid var(--line); margin-top: 11
 .footer-inner img { height: 44px; width: auto; }
 .footer-inner p { margin: 0; font-size: .9rem; color: var(--text-faint); }
 .footer-inner .legal { display: inline-block; margin-top: 6px; font-size: .82rem; letter-spacing: .04em; }
+.footer-inner a.legal { text-decoration: underline; text-underline-offset: 3px; transition: color .2s; }
+.footer-inner a.legal:hover { color: var(--orange); }
 
 /* ---------- Animations d'apparition ---------- */
 .js .reveal { opacity: 0; transform: translateY(36px); transition: opacity .9s var(--ease), transform .9s var(--ease); }
