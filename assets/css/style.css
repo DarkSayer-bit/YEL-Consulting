@@ -1,6 +1,10 @@
 /* ==========================================================
    YEL Consulting — thème issu du logo (#292929 / #faa200)
    ========================================================== */
+/* Polices hébergées sur le site (pas d'appel à Google) */
+@font-face { font-family: "Saira"; font-style: normal; font-weight: 300 700; font-display: swap; src: url("../fonts/saira-latin.woff2") format("woff2"); }
+@font-face { font-family: "Saira Stencil One"; font-style: normal; font-weight: 400; font-display: swap; src: url("../fonts/saira-stencil-one-latin.woff2") format("woff2"); }
+
 :root {
   --bg: #292929;
   --bg-deep: #1f1f1f;
